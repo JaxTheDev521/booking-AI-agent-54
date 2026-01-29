@@ -1,0 +1,8 @@
+{
+  "name": "BookKing – Smart Booking AI",
+  "description": "A high-impact, futuristic SaaS architecture visualization for an AI-powered booking ecosystem. Features bold neon aesthetics, interactive system flows, and glassmorphism UI.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}

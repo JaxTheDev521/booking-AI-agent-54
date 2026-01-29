@@ -1,0 +1,88 @@
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BookKing – AI Booking Ecosystem</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              midnight: '#0F051D',
+              purpleDeep: '#2A0A4A',
+              violetElectric: '#7C3AED',
+              cyanNeon: '#00F5FF',
+              orangeSolar: '#FF8A00',
+              greenLime: '#4ADE80',
+            },
+            fontFamily: {
+              sans: ['Inter', 'sans-serif'],
+              heading: ['Space Grotesk', 'sans-serif'],
+            },
+          },
+        },
+      };
+    </script>
+    <style>
+      body {
+        background-color: #0F051D;
+        color: white;
+        overflow-x: hidden;
+      }
+      .glass {
+        background: rgba(255, 255, 255, 0.05);
+        backdrop-filter: blur(20px);
+        -webkit-backdrop-filter: blur(20px);
+        border: 1px solid rgba(255, 255, 255, 0.15);
+      }
+      .neon-glow-violet:hover {
+        box-shadow: 0 0 20px rgba(124, 58, 237, 0.5);
+      }
+      .neon-glow-cyan:hover {
+        box-shadow: 0 0 20px rgba(0, 245, 255, 0.5);
+      }
+      .gradient-text {
+        background: linear-gradient(to right, #7C3AED, #00F5FF);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+      }
+      .gradient-bg-ai {
+        background: linear-gradient(135deg, #7C3AED 0%, #00F5FF 100%);
+      }
+      .gradient-bg-cta {
+        background: linear-gradient(135deg, #FF8A00 0%, #FF3D00 100%);
+      }
+      ::-webkit-scrollbar {
+        width: 8px;
+      }
+      ::-webkit-scrollbar-track {
+        background: #0F051D;
+      }
+      ::-webkit-scrollbar-thumb {
+        background: #2A0A4A;
+        border-radius: 10px;
+      }
+      ::-webkit-scrollbar-thumb:hover {
+        background: #7C3AED;
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react": "https://esm.sh/react@^19.2.4",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.4/",
+    "react/": "https://esm.sh/react@^19.2.4/",
+    "lucide-react": "https://esm.sh/lucide-react@^0.563.0",
+    "framer-motion": "https://esm.sh/framer-motion@^12.29.2"
+  }
+}
+</script>
+</head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
